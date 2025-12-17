@@ -877,6 +877,9 @@ espeak-ng-data/smj_dict: dictsource/smj_list dictsource/smj_rules
 sq: espeak-ng-data/sq_dict
 espeak-ng-data/sq_dict: dictsource/sq_list dictsource/sq_rules dictsource/sq_extra dictsource/sq_emoji
 
+tdt: espeak-ng-data/tdt_dict
+espeak-ng-data/tdt_dict: dictsource/tdt_list dictsource/tdt_rules dictsource/tdt_extra
+
 dictsource/sr_emoji:
 	@echo "  EMOJI     $@"
 	@if test x"${CLDR_PATH}" = x ; then \

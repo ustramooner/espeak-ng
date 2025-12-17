@@ -135,6 +135,7 @@ To check, what languages are supported by distributed version, run `espeak-ng --
 | `aav`       | `vi`              | Austroasiatic         | Vietnamese                  | Northern Vietnam       |
 | `aav`       | `vi-vn-x-south`   | Austroasiatic         | Vietnamese                  | Southern Vietnam       |
 | `cel`       | `cy`              | Celtic                | Welsh                       |                        |
+| `poz`       | `tdt`             | NOTSURE                 | Tetun                     |                        |
 
 The languages in espeak-ng are grouped by their
 [ISO 639-5](https://en.wikipedia.org/wiki/List_of_ISO_639-5_codes) language

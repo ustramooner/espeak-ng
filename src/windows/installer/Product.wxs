@@ -613,6 +613,9 @@
                         <Component Id="kok" Guid="627D0A1E-1B37-4079-89FC-72161F2799F4">
                             <File Id="kok" KeyPath="yes" Source="$(var.ProjectDir)\..\..\..\espeak-ng-data\lang\inc\kok" />
                         </Component>
+                        <Component Id="tdt" Guid="627D0A1E-1B37-4079-89FC-72161F2799F4">
+                            <File Id="tdt" KeyPath="yes" Source="$(var.ProjectDir)\..\..\..\espeak-ng-data\lang\poz\tdt" />
+                        </Component>
                         <Component Id="mr" Guid="3C69F5F9-5CF0-4854-8180-4BAF2CD41C29">
                             <File Id="mr" KeyPath="yes" Source="$(var.ProjectDir)\..\..\..\espeak-ng-data\lang\inc\mr" />
                         </Component>
@@ -1642,6 +1645,7 @@
       <ComponentRef Id="gu" />
       <ComponentRef Id="hi" />
       <ComponentRef Id="kok" />
+      <ComponentRef Id="tdt" />
       <ComponentRef Id="mr" />
       <ComponentRef Id="ne" />
       <ComponentRef Id="or" />
