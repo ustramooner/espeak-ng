@@ -1,0 +1,402 @@
+﻿// Tetun Dili lists. (Based on Indonesian and Portuguese files)
+// This file in UTF8 encoded
+// Letter names
+a	'a
+b	'be
+c	'se
+d	'de
+e     'e // Also Portuguese spelling of ‘and’
+f	'Efi
+g	'ge
+h	'ha
+i	i // Also an unstressed word ‘and’
+j	Z'Ota
+k	'ka
+l	'Eli
+m	'Emi
+n	'Eni
+o	'O
+p	'pe
+q	'ke
+r	'Eri
+s	'Esi
+t	'te
+u	'u
+v	've
+w	'we
+x	'Sis
+y	'je
+z	'zE
+
+// Numbers. Read in Tetun
+_0	z'Ero
+_1	'ida
+_2	r'ua
+_3	t'olu
+_4	h'at
+_5	l'ima
+_6	n'en
+_7	h'itu
+_8	w'alu
+_9	s'ia
+_10	san'ulu
+_11	san'ulur,esin'ida
+_12	san'ulur,esinr'ua
+_13	san'ulur,esint'olu
+_14	san'ulur,esinh'at
+_15	san'ulur,esinl'ima
+_16	san'ulur,esinn'en
+_17	san'ulur,esinh'itu
+_18	san'ulur,esinw'alu
+_19	san'ulur,esins'ia
+_2X	r'uan,ulu
+_3X	t'olun,ulu
+_4X	h'atn,ulu
+_5X	l'iman,ulu
+_6X	n'en,ulu
+_7X	h'itun,ulu
+_8X	w'alun,ulu
+_9X	s'ian,ulu
+_0C	'atus
+_1C	,atus'ida
+_2C	,atus'r'ua
+_3C	,atus't'olu
+_4C	,atus'h'at
+_5C	,atus'l'ima
+_6C	,atus'n'en
+_7C	,atus'h'itu
+_8C	,atus'w'alu
+_9C	,atus's'ia
+_0M1	r'ihun
+_1M1	r,ihun'ida
+_0M2	mil'jaun
+_0M3	bil'jaun
+_0M4	trilj'aun
+_dpt	_v'irgula
+_0and	r,esin
+
+// Unstressed words ($u = unstressed)
+la		$u
+iha		$u
+hosi		$u
+husi		$u
+ba		$u
+kona ba		$u
+atu		$u
+sei		$u
+ka		$u
+i		$u
+no		$u
+mak		$u
+ke		$u
+katak		$u
+se		$u
+pur		$u // Portuguese loans
+per		$u
+desde		$u
+entre		$u
+sobre		$u
+en		$u
+de		$u
+purke		$u
+komu		$u
+antes		$u
+sein		$u
+
+// Accent names
+_lig	ligad'ura
+_acu	as'entuag'udu // á
+_ac2	as'entuag'udud'uplu
+_brv	br'Eve
+_ced	sed'ilja
+_cir	sirkuNfl'Eksu
+_dia	tr'ema
+_dot	p'oNtu
+_grv	a'entugr'ave
+_hac	kar'oN
+_mcn	makr'oN
+_ogo	ogon'ek
+_rng	an'Eu
+_stk	b'axa
+_tld	t'il
+
+// alphabets
+_ar	'arabi
+_cyr	sir'iliku
+_he	ebr'aIku
+_zh	Sin'es
+
+// Character names
+_á	$accent
+_à	$accent   // à can be a word
+â	$accent
+ã	$accent
+ç	$accent
+_é	$accent   // é can be a word
+ê	$accent
+í	$accent
+_ó	$accent
+ô	$accent
+õ	$accent
+ú	$accent
+ü	$accent
+v	ve       // not roman numbers
+x	Sis
+
+// Fonts and symbols
+_cap	maI'uskulu
+_sub	||subskr'itu
+_sup	||sobreskr'itu
+_?A	l'etra_
+_??	s'imbolu_
+_#32	esp'asu
+_#9	tab
+*	f'itun
+=	__igw'al_	$max3
+.	p'oNtu		$max3
++	maIs		$max3
+%	pors'eNtu	$max3
+&	_'i_
+@	ar'oba
+€	'euru
+£	l'ibra
+¥	j'en
+¢	seNt'avus
+§	ses'aun
+_!	eSklamas'auN
+_"	'aspas
+#	l'utu
+_&	'i
+_'	ap'Ostr,ofu
+_(	l,okepar'eNteze
+¶	par'agrafu
+●	s'ir-kulu
+■	k'aixa
+÷	divid'irp'or
+ ×	v'ezis
+µ	m'ikru
+_)	t,akapar'ENteze
+_*	f'itun
+_−	m'enus
+№	n'umeru
+∞	iNfin'itu
+∫	iNtegr'al
+⅓	uNt'er-su
+⅔	doIst'er-sus
+¼	uNku'ar-tu
+½	m'eIu
+¾	treskw'ar-tus
+®	reZistr'adu
+↑	s'Etabal'eten
+↓	s'Etabakr'aik
+←	s'Etabak'aruk
+→	s'Etabal'os
+™	m'ar-kareZiSt'a
+_,	v'irgula
+_-	'ifeN
+_/	b'ara
+_:	d,oIsp'oNtus
+_;	p,oNtu_iv'irgula
+_<      men'Or
+_>	maI'Or
+_?	,iNter,ogas'aun
+_[	l,okepar'Entezekuadr'adu
+_\	b,ara,iNvert'ida
+_]	t,akapar'Entezekuadr'adu
+_^	s,irkuNfl'Eksu
+_´	as'eNtu,ag'udu
+·	p'oNtuseiNtr'adu
+__	s,ublin^'adu
+_`	as'entugr'ave
+_{	l,okepar'EntezeS'avi
+_|	b,arav,ertik'al
+_}	t,akapar'EntezeS'avi
+_~	t'il
+_¡	,esklamas,auN,iNvert'ida
+_¿	,iNtex,ogas,auN iNvert'ida
+_"	l'oke'aspas||d'uplas
+º	maskul'inu
+ª	femin'inu
+°	gr'au
+
+// Ordinal numbers
+_1º	prim'eIru
+_1ª	prim'eIra
+_#º	u
+_#ª	a
+_ord	o
+_1o	prim'eIr
+_2o	seg'uNd
+_3o	ter-s'eIr
+_4o	badalah'at // 4 up in Tetun
+_5o	badalal'ima
+_6o	badalan'en
+_7o	badalah'itu
+_8o	badalaw'alu
+_9o	badalas'ia
+_1Xo	badalas'anulu
+
+// Exceptions to “nh” rule: “bain/wain”+number
+bainhira       b,ainh'ira
+bainhaat       b,ainh'at
+bainhitu       b,ainh'itu
+wainhira       w,ainh'ira
+wainhaat       w,ainh'at
+wainhitu       w,ainh'itu
+
+// Abbreviations
+abc	$abbrev
+ac	'as'e
+etc	,ets'Et:ra
+(http ://)	h,atete'pe_
+jpeg	Ze'Eg
+mpeg	,Emp'Eg
+nvda	$abbrev
+oms	$abbrev
+usb	$abbrev
+dr	dowtor	$dot
+dra	dowt'ora	$dot
+mr	m'ister	$dot
+mrs	m'irsis	$dot
+prof	pr'Of	$dot
+profº	pr,ofes'or
+profª	pr,ofes'ora
+engº	enZen^'eIru
+engª	enZen^'eIra
+nº	n'umeru
+sr	sen^'Or dot
+sra	sen^'Ora dot
+
+// Main word dictionary
+// Foreign words
+alt        'alt
+back       b'Ek
+backup     bEk'ap
+backups    bEk'aps
+cancel     k'EnsEl
+caps       k'aps
+ctrl       k,oNt:r'Ol
+doc        d'Ok
+delete     d'il'it
+design     d,iz'ain
+designer	dez'aIner
+desktop	'desktOp
+dj         d,i:dZ'eI
+download   d'awnl,Od
+drive	dr'aIv
+end        'end
+enter	'eNter
+esc     'Esk
+explorer   ,ekspl'O:rar
+flash	'flES
+frame      fr'eIm
+game	g'eIm
+gay	geI
+gmail      j,im'eIl
+google     g'u:gal
+hardware   h'ard,w'Er
+happy      h'Epi
+home       h'om
+hotmail    h'Otm'eIl
+install    ,inst'al
+Intranet   iNtran'Et
+jazz	     dZEs
+laser		l'eIzer
+lasers	l'eIzers
+laptop	'lEptOp
+layout     l'eI,aut
+login      'logiN
+mail       m'eIl
+marketing	m'arketiN
+master	m'aster
+mouse      m'aus
+next       n'Ekst
+ok         Ok'eI
+offline    Ofl'aIN
+online     oNlaIN
+org        Org
+pause      p'au:z
+page       p'eIdZ
+podcast	pOdkEst
+ranking	r'aNkiN
+readme     r'i:dmi:
+right      r'aIt
+scanner     sk'Enar
+sky         sk'aI
+shake	      S'eIk
+shift      S'ift
+scroll     sk:r'ol
+site       s'aIt
+shopping	S'OpiN
+slide		sl'aId
+software   s'Oft,w'Er
+space      sp'eIs
+sporting   sp'Ort,ing
+ tab       t'ab
+ tablet    t'ablet
+  tablets  t'ablets
+update		apd'eIt
+upgrade		apgr'eId
+upload		apl'oud
+web              w'Eb
+writer r'aIter
+xerox	S'ErOks
+yahoo      'i,ah'u
+yes        j'Es
+// Foreign product names
+access      'aks,Es
+adobe       ad'Obi
+android     aNdr'Oid
+apple      'Epol
+outdoor	autd'Or
+baby	      b'eIbi
+campari	kamp'ari
+chrome	kr'om
+corpus	k'Or@-pus
+excel       ,Eks'El
+express     ,Ekspr'Es
+espeak      isp'i:k
+espeakedit  isp'i:kEd,it
+facebook    f'eIsbuk
+file        f'ail.
+firefox     f'air@fOks
+front       fr'ont
+high        haI
+jaws        dZ'au:z
+lady	      l'eIdy
+linux       l,in'uks
+ live        l'aiv
+maker       m'eIkar-
+mac         mEk
+media       m'Ed,ia
+messenger   m'EsandZar-
+microsoft   m,ik:r'os,Oft
+netbooks   nEtbuks
+notebook   nowtbuk
+notebooks   nowtbuks
+office      'Of,is
+openoffice  'opeN|'Ofis
+outlook     'autl'uk
+paint       p'aint
+player      pl'eIar-
+point       p'oint
+power       p'auar-
+product     p:r'odakt
+Publisher   p'abl,iSar-
+reader      r'id,ar-
+setup       s'Et'ap
+scout       sk'aut
+skype       sk'aip
+Slackware   sl'akwer-
+smart       sm'art
+society     sos'aIty
+speak       spi:k
+start       st'art
+time        t'aIm
+twitter     tw'iter
+ubuntu      ub'untu
+unix        ,u:n'iks
+unix        j'uniks
+wagner     v'agner
+windows     w'iNd'ou:z
+

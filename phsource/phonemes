@@ -1848,6 +1848,9 @@ include ph_greek_ancient
 phonemetable id base2
 include ph_indonesian
 
+phonemetable tdt base2
+include ph_tetun
+
 phonemetable it base2
 include ph_italian
 
